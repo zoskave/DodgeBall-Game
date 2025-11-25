@@ -1,0 +1,13 @@
+local InputController = require(script.Parent.Controllers.InputController)
+local ChargeIndicator = require(script.Parent.Components.ChargeIndicator)
+local ChargeVFX = require(script.Parent.Components.ChargeVFX)
+local AimIndicator = require(script.Parent.Components.AimIndicator)
+local CatchIndicator = require(script.Parent.Components.CatchIndicator)
+local DashIndicator = require(script.Parent.Components.DashIndicator)
+
+InputController.initialize()
+ChargeIndicator.initialize()
+ChargeVFX.initialize()
+AimIndicator.initialize()
+CatchIndicator.initialize()
+DashIndicator.initialize()
